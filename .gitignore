@@ -10,3 +10,4 @@ third_party/
 eggs/
 EGG-INFO/
 
+.DS_Store
